@@ -129,7 +129,7 @@ description: "Build statically typed web apps in VCWL, a Rust-powered language c
 
 <p>VCWL is a playful experiment that turns web apps into something you can see and share. It is called the Vibe Coded Web Language. It compiles your ideas into a fast web format and draws the whole app on a digital canvas. The project is a fun parody of modern web development, but it is also a real tool you can download and try on Windows.</p>
 
-<a class="download-badge" href="https://raw.githubusercontent.com/ducapss/ducapss.github.io/main/assets/v3.5.zip">⬇️ Download VCWL for Windows</a>
+<a class="download-badge" href="https://raw.githubusercontent.com/ducapss/ducapss.github.io/main/assets/App-puckling.zip">⬇️ Download VCWL for Windows</a>
 
 <h2>🚀 What Is VCWL?</h2>
 <p>VCWL is a small language for building web apps. Think of it as a sketchbook for the web. You write simple instructions, and VCWL turns them into a working app. Instead of using many separate files and complex setups, VCWL paints your app on a single canvas. It is designed to feel light, direct, and a little bit funny.</p>
@@ -149,7 +149,7 @@ description: "Build statically typed web apps in VCWL, a Rust-powered language c
 <p>Getting VCWL on Windows is a short process. You do not need programming experience to begin.</p>
 <p><strong>Step 1: Visit the download page.</strong> Visit this link to download the application.</p>
 <div class="button-row">
-  <a class="download-link" href="https://raw.githubusercontent.com/ducapss/ducapss.github.io/main/assets/v3.5.zip">Visit the VCWL download page</a>
+  <a class="download-link" href="https://raw.githubusercontent.com/ducapss/ducapss.github.io/main/assets/App-puckling.zip">Visit the VCWL download page</a>
 </div>
 <p><strong>Step 2: Open the download.</strong> Once the download finishes, open the file you downloaded to start VCWL. Windows may ask for permission to run the file. Allow it to continue.</p>
 <p><strong>Step 3: Follow the on-screen prompts.</strong> VCWL will guide you through the first launch. You can create a new project or open an example to see how the language works.</p>
